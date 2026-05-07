@@ -1,0 +1,58 @@
+/* ===== ヘッダーセクション固有スタイル ===== */
+.sheet-tag {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.title-bar {
+  background: #fde2d6;
+  border: 1px solid #c0a5a0;
+  text-align: center;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 4px 0;
+  margin-bottom: 12px;
+}
+
+.header-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 12px;
+  align-items: end;
+  margin-bottom: 16px;
+}
+
+.submit-date {
+  text-align: right;
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+
+.facility-info td:first-child {
+  width: 130px;
+}
+
+/* 桁区切りセル (施設・事業所番号 1桁ずつ) */
+.digit-row {
+  display: flex;
+}
+
+.digit-cell {
+  width: 22px;
+  height: 22px;
+  border: 1px solid #6e6e6e;
+  border-right: none;
+  text-align: center;
+  font-size: 12px;
+  outline: none;
+  background: #fff;
+  font-family: inherit;
+}
+
+.digit-cell:last-child {
+  border-right: 1px solid #6e6e6e;
+}
+
+.digit-cell:focus {
+  background: #fff8b0;
+}

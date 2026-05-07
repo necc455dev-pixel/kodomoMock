@@ -1,0 +1,59 @@
+/* ===== (2) 職員一覧 セクション固有スタイル ===== */
+.staff-meta {
+  margin-bottom: 4px;
+}
+
+.staff-meta td {
+  width: 16.6%;
+}
+
+.staff-table {
+  margin-bottom: 4px;
+  font-size: 11px;
+}
+
+.staff-table th {
+  background: #fde2d6;
+  font-size: 11px;
+  line-height: 1.2;
+  padding: 2px;
+}
+
+.staff-table .idx-col {
+  width: 28px;
+  writing-mode: horizontal-tb;
+}
+
+.staff-table .name-col { width: 140px; }
+.staff-table .job-col { width: 120px; }
+.staff-table .yr-col { width: 50px; }
+.staff-table .mo-col { width: 50px; }
+
+.staff-table .total-col {
+  width: 90px;
+  background: #fde2d6;
+}
+
+.staff-table .qual-col {
+  width: 160px;
+}
+
+.staff-table .row-num {
+  background: #f0f0f0;
+  font-size: 10px;
+  width: 28px;
+}
+
+.staff-table tbody td {
+  height: 20px;
+}
+
+.staff-table .readonly {
+  background: #ddd;
+  color: #555;
+  font-size: 11px;
+}
+
+.staff-table tfoot .readonly.yellow {
+  background: #ffff99;
+}

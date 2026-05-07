@@ -1,0 +1,58 @@
+<div [formGroup]="form()" class="header-section">
+  <div class="sheet-tag">別紙様式１</div>
+
+  <div class="title-bar">
+    令和&nbsp;<input type="text" class="inline-input w-3" formControlName="fiscalYear" />&nbsp;年度加算率等認定申請書（処遇改善等加算）
+  </div>
+
+  <div class="header-grid">
+    <div class="header-left">
+      <table class="tbl">
+        <tr>
+          <td class="lbl peach"><input type="text" class="cell" formControlName="governorName" /> 知 事 殿</td>
+        </tr>
+        <tr>
+          <td class="lbl peach"><input type="text" class="cell" formControlName="mayorName" /> 長 殿</td>
+        </tr>
+      </table>
+    </div>
+    <div class="header-right">
+      <div class="submit-date">
+        令和 <input type="text" class="inline-input w-2" formControlName="submitDate" /> 年 月 日
+      </div>
+      <table class="tbl facility-info">
+        <tr>
+          <td class="lbl peach">市 町 村 名</td>
+          <td><input type="text" class="cell" formControlName="municipality" /></td>
+        </tr>
+        <tr>
+          <td class="lbl peach">施 設 ・ 事 業 所 名</td>
+          <td><input type="text" class="cell" formControlName="facilityName" /></td>
+        </tr>
+        <tr>
+          <td class="lbl peach">施 設 ・ 事 業 所 類 型</td>
+          <td><input type="text" class="cell" formControlName="facilityType" /></td>
+        </tr>
+        <tr>
+          <td class="lbl peach">施 設 ・ 事 業 所 番 号</td>
+          <td>
+            <div class="digit-row" formArrayName="facilityNumber">
+              @for (d of facilityNumberArray().controls; track $index) {
+                <input
+                  type="text"
+                  maxlength="1"
+                  class="digit-cell"
+                  [formControlName]="$index"
+                />
+              }
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="lbl peach">設 置 者</td>
+          <td><input type="text" class="cell" formControlName="founder" /></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</div>
